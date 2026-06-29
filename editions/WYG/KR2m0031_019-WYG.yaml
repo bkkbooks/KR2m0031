@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/WYG/v1/juan/19
+seq: 19
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_019-1a, image: WYG0651/WYG0651-0588a.png}
+body:
+  text: 明謚紀彚編卷十九明郭良翰撰臣謚異流文康榮靖邵元節致一真人贈少師嘉靖隆慶初追奪江西貴溪人榮康惠肅陶仲文秉一真人恭誠伯嘉靖隆慶初追奪湖廣黄岡人按元節初死内閣擬二謚以請御批俱用之見顧文康夏文愍諸公碑誌可據後仲文死遂用邵例耳明謚紀彚編卷十九
+  hash: sha256:565304071f9ffdbb88c7222b4faaac5288559faa8fcc3f91ee93c1dfdb8e4e98
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷十九
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_019.txt
+hash: sha256:c64c692fd5264e49203c12d4d7cc90021f97f8c780686d78de89d9d555f451f5

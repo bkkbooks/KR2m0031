@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/krp/v1/juan/13
+seq: 13
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_013-1a, image: WYG0651/WYG0651-0552a.png}
+body:
+  text: 明謚紀彚編卷十三明郭良翰撰尊謚十王妃愍烈秦愍王妃王氏洪武恭惠趙王髙燧妃沐氏永樂貞烈周府羅山王有熼妃張氏宣徳衞恭王妃楊氏正統寧府信豐悼惠王妃劉氏周憲王妃鞏氏韓靖王妃劉氏景泰貞惠越靖王妃吳氏正統貞肅周府河隂王妃鞏氏正統貞順鄭府新平王妃巫氏景泰趙惠王繼妃邵氏蜀府永川莊簡王妃何氏天順肅貞唐悼簡世子妃胡氏正統靜節蜀獻王繼妃徐氏天順明謚紀彚編卷十三
+  hash: sha256:4d5d4db6165c6d4ea9b40ca1246d80ae58f07e5518134e5a824c481ec9c2ca54
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷十三
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_013.txt
+hash: sha256:68ec9fc7dc494bd32ea87115925343ec559ab0511009a6be09037375daba95dc

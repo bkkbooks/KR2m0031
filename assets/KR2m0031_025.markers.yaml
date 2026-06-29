@@ -1,0 +1,607 @@
+canonical_identifier: bkk:krp/KR2m0031/bkk/v1/markers/25
+seq: 25
+markers:
+  front:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR2m0031_WYG_025-1a01}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR2m0031_WYG_025-1a02}
+  - {type: indent, offset: 0, content: 　, id: KR2m0031_krp_025-bkkind1}
+  - {type: 'kr:newline', offset: 9, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl2}
+  - {type: line-break, offset: 9, content: '', id: KR2m0031_WYG_025-1a03}
+  - {type: indent, offset: 9, content: 　　　　　　　　　　　　, id: KR2m0031_krp_025-bkkind2}
+  - {type: indent, offset: 10, content: 　, id: KR2m0031_krp_025-bkkind3}
+  - {type: indent, offset: 13, content: 　, id: KR2m0031_krp_025-bkkind4}
+  - {type: 'kr:newline', offset: 14, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl3}
+  - {type: line-break, offset: 14, content: '', id: KR2m0031_WYG_025-1a04}
+  - {type: indent, offset: 14, content: 　　, id: KR2m0031_krp_025-bkkind5}
+  - {type: 'kr:newline', offset: 16, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl4}
+  - {type: line-break, offset: 16, content: '', id: KR2m0031_WYG_025-1a05}
+  - {type: indent, offset: 16, content: 　　　, id: KR2m0031_krp_025-bkkind6}
+  - {type: 'kr:newline', offset: 34, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl5}
+  - {type: line-break, offset: 34, content: '', id: KR2m0031_WYG_025-1a06}
+  - {type: indent, offset: 34, content: 　　　, id: KR2m0031_krp_025-bkkind7}
+  - {type: 'kr:newline', offset: 52, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl6}
+  - {type: line-break, offset: 52, content: '', id: KR2m0031_WYG_025-1a07}
+  - {type: indent, offset: 52, content: 　　　, id: KR2m0031_krp_025-bkkind8}
+  - {type: 'kr:newline', offset: 64, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl7}
+  - {type: line-break, offset: 64, content: '', id: KR2m0031_WYG_025-1a08}
+  - {type: 'kr:newline', offset: 85, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl8}
+  - {type: page-break, offset: 85, content: '', id: KR2m0031_WYG_025-1b, image: WYG0651/WYG0651-0599b.png}
+  - {type: 'kr:newline', offset: 85, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl9}
+  - {type: line-break, offset: 85, content: '', id: KR2m0031_WYG_025-1b01}
+  - {type: 'kr:newline', offset: 98, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl10}
+  - {type: line-break, offset: 98, content: '', id: KR2m0031_WYG_025-1b02}
+  - {type: 'kr:newline', offset: 117, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl11}
+  - {type: line-break, offset: 117, content: '', id: KR2m0031_WYG_025-1b03}
+  - {type: 'kr:newline', offset: 138, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl12}
+  - {type: line-break, offset: 138, content: '', id: KR2m0031_WYG_025-1b04}
+  - {type: 'kr:newline', offset: 155, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl13}
+  - {type: line-break, offset: 155, content: '', id: KR2m0031_WYG_025-1b05}
+  - {type: 'kr:newline', offset: 176, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl14}
+  - {type: line-break, offset: 176, content: '', id: KR2m0031_WYG_025-1b06}
+  - {type: 'kr:newline', offset: 182, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl15}
+  - {type: line-break, offset: 182, content: '', id: KR2m0031_WYG_025-1b07}
+  - {type: 'kr:newline', offset: 200, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl16}
+  - {type: line-break, offset: 200, content: '', id: KR2m0031_WYG_025-1b08}
+  - {type: 'kr:newline', offset: 221, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl17}
+  - {type: page-break, offset: 221, content: '', id: KR2m0031_WYG_025-2a, image: WYG0651/WYG0651-0599c.png}
+  - {type: 'kr:newline', offset: 221, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl18}
+  - {type: line-break, offset: 221, content: '', id: KR2m0031_WYG_025-2a01}
+  - {type: 'kr:newline', offset: 223, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl19}
+  - {type: line-break, offset: 223, content: '', id: KR2m0031_WYG_025-2a02}
+  - {type: 'kr:newline', offset: 243, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl20}
+  - {type: line-break, offset: 243, content: '', id: KR2m0031_WYG_025-2a03}
+  - {type: 'kr:newline', offset: 259, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl21}
+  - {type: line-break, offset: 259, content: '', id: KR2m0031_WYG_025-2a04}
+  - {type: 'kr:newline', offset: 280, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl22}
+  - {type: line-break, offset: 280, content: '', id: KR2m0031_WYG_025-2a05}
+  - {type: 'kr:newline', offset: 299, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl23}
+  - {type: line-break, offset: 299, content: '', id: KR2m0031_WYG_025-2a06}
+  - {type: 'kr:newline', offset: 320, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl24}
+  - {type: line-break, offset: 320, content: '', id: KR2m0031_WYG_025-2a07}
+  - {type: 'kr:newline', offset: 321, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl25}
+  - {type: line-break, offset: 321, content: '', id: KR2m0031_WYG_025-2a08}
+  - {type: 'kr:newline', offset: 342, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl26}
+  - {type: page-break, offset: 342, content: '', id: KR2m0031_WYG_025-2b, image: WYG0651/WYG0651-0599d.png}
+  - {type: 'kr:newline', offset: 342, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl27}
+  - {type: line-break, offset: 342, content: '', id: KR2m0031_WYG_025-2b01}
+  - {type: 'kr:newline', offset: 347, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl28}
+  - {type: line-break, offset: 347, content: '', id: KR2m0031_WYG_025-2b02}
+  - {type: 'kr:newline', offset: 368, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl29}
+  - {type: line-break, offset: 368, content: '', id: KR2m0031_WYG_025-2b03}
+  - {type: 'kr:newline', offset: 389, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl30}
+  - {type: line-break, offset: 389, content: '', id: KR2m0031_WYG_025-2b04}
+  - {type: 'kr:newline', offset: 400, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl31}
+  - {type: line-break, offset: 400, content: '', id: KR2m0031_WYG_025-2b05}
+  - {type: 'kr:newline', offset: 421, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl32}
+  - {type: line-break, offset: 421, content: '', id: KR2m0031_WYG_025-2b06}
+  - {type: 'kr:newline', offset: 442, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl33}
+  - {type: line-break, offset: 442, content: '', id: KR2m0031_WYG_025-2b07}
+  - {type: 'kr:newline', offset: 447, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl34}
+  - {type: line-break, offset: 447, content: '', id: KR2m0031_WYG_025-2b08}
+  - {type: 'kr:newline', offset: 463, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl35}
+  - {type: page-break, offset: 463, content: '', id: KR2m0031_WYG_025-3a, image: WYG0651/WYG0651-0600a.png}
+  - {type: 'kr:newline', offset: 463, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl36}
+  - {type: line-break, offset: 463, content: '', id: KR2m0031_WYG_025-3a01}
+  - {type: 'kr:newline', offset: 484, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl37}
+  - {type: line-break, offset: 484, content: '', id: KR2m0031_WYG_025-3a02}
+  - {type: 'kr:newline', offset: 505, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl38}
+  - {type: line-break, offset: 505, content: '', id: KR2m0031_WYG_025-3a03}
+  - {type: 'kr:newline', offset: 525, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl39}
+  - {type: line-break, offset: 525, content: '', id: KR2m0031_WYG_025-3a04}
+  - {type: 'kr:newline', offset: 546, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl40}
+  - {type: line-break, offset: 546, content: '', id: KR2m0031_WYG_025-3a05}
+  - {type: 'kr:newline', offset: 553, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl41}
+  - {type: line-break, offset: 553, content: '', id: KR2m0031_WYG_025-3a06}
+  - {type: 'kr:newline', offset: 574, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl42}
+  - {type: line-break, offset: 574, content: '', id: KR2m0031_WYG_025-3a07}
+  - {type: 'kr:newline', offset: 582, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl43}
+  - {type: line-break, offset: 582, content: '', id: KR2m0031_WYG_025-3a08}
+  - {type: 'kr:newline', offset: 603, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl44}
+  - {type: page-break, offset: 603, content: '', id: KR2m0031_WYG_025-3b, image: WYG0651/WYG0651-0600b.png}
+  - {type: 'kr:newline', offset: 603, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl45}
+  - {type: line-break, offset: 603, content: '', id: KR2m0031_WYG_025-3b01}
+  - {type: 'kr:newline', offset: 605, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl46}
+  - {type: line-break, offset: 605, content: '', id: KR2m0031_WYG_025-3b02}
+  - {type: 'kr:newline', offset: 626, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl47}
+  - {type: line-break, offset: 626, content: '', id: KR2m0031_WYG_025-3b03}
+  - {type: 'kr:newline', offset: 632, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl48}
+  - {type: line-break, offset: 632, content: '', id: KR2m0031_WYG_025-3b04}
+  - {type: 'kr:newline', offset: 653, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl49}
+  - {type: line-break, offset: 653, content: '', id: KR2m0031_WYG_025-3b05}
+  - {type: 'kr:newline', offset: 675, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl50}
+  - {type: line-break, offset: 675, content: '', id: KR2m0031_WYG_025-3b06}
+  - {type: 'kr:newline', offset: 696, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl51}
+  - {type: line-break, offset: 696, content: '', id: KR2m0031_WYG_025-3b07}
+  - {type: 'kr:newline', offset: 702, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl52}
+  - {type: line-break, offset: 702, content: '', id: KR2m0031_WYG_025-3b08}
+  - {type: 'kr:newline', offset: 723, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl53}
+  - {type: page-break, offset: 723, content: '', id: KR2m0031_WYG_025-4a, image: WYG0651/WYG0651-0600c.png}
+  - {type: 'kr:newline', offset: 723, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl54}
+  - {type: line-break, offset: 723, content: '', id: KR2m0031_WYG_025-4a01}
+  - {type: 'kr:newline', offset: 726, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl55}
+  - {type: line-break, offset: 726, content: '', id: KR2m0031_WYG_025-4a02}
+  - {type: 'kr:newline', offset: 747, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl56}
+  - {type: line-break, offset: 747, content: '', id: KR2m0031_WYG_025-4a03}
+  - {type: 'kr:newline', offset: 752, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl57}
+  - {type: line-break, offset: 752, content: '', id: KR2m0031_WYG_025-4a04}
+  - {type: 'kr:newline', offset: 773, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl58}
+  - {type: line-break, offset: 773, content: '', id: KR2m0031_WYG_025-4a05}
+  - {type: 'kr:newline', offset: 784, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl59}
+  - {type: line-break, offset: 784, content: '', id: KR2m0031_WYG_025-4a06}
+  - {type: 'kr:newline', offset: 805, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl60}
+  - {type: line-break, offset: 805, content: '', id: KR2m0031_WYG_025-4a07}
+  - {type: 'kr:newline', offset: 811, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl61}
+  - {type: line-break, offset: 811, content: '', id: KR2m0031_WYG_025-4a08}
+  - {type: 'kr:newline', offset: 832, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl62}
+  - {type: page-break, offset: 832, content: '', id: KR2m0031_WYG_025-4b, image: WYG0651/WYG0651-0600d.png}
+  - {type: 'kr:newline', offset: 832, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl63}
+  - {type: line-break, offset: 832, content: '', id: KR2m0031_WYG_025-4b01}
+  - {type: 'kr:newline', offset: 837, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl64}
+  - {type: line-break, offset: 837, content: '', id: KR2m0031_WYG_025-4b02}
+  - {type: 'kr:newline', offset: 858, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl65}
+  - {type: line-break, offset: 858, content: '', id: KR2m0031_WYG_025-4b03}
+  - {type: 'kr:newline', offset: 871, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl66}
+  - {type: line-break, offset: 871, content: '', id: KR2m0031_WYG_025-4b04}
+  - {type: 'kr:newline', offset: 892, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl67}
+  - {type: line-break, offset: 892, content: '', id: KR2m0031_WYG_025-4b05}
+  - {type: 'kr:newline', offset: 913, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl68}
+  - {type: line-break, offset: 913, content: '', id: KR2m0031_WYG_025-4b06}
+  - {type: 'kr:newline', offset: 917, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl69}
+  - {type: line-break, offset: 917, content: '', id: KR2m0031_WYG_025-4b07}
+  - {type: 'kr:newline', offset: 938, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl70}
+  - {type: line-break, offset: 938, content: '', id: KR2m0031_WYG_025-4b08}
+  - {type: 'kr:newline', offset: 939, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl71}
+  - {type: page-break, offset: 939, content: '', id: KR2m0031_WYG_025-5a, image: WYG0651/WYG0651-0601a.png}
+  - {type: 'kr:newline', offset: 939, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl72}
+  - {type: line-break, offset: 939, content: '', id: KR2m0031_WYG_025-5a01}
+  - {type: 'kr:newline', offset: 960, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl73}
+  - {type: line-break, offset: 960, content: '', id: KR2m0031_WYG_025-5a02}
+  - {type: 'kr:newline', offset: 961, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl74}
+  - {type: line-break, offset: 961, content: '', id: KR2m0031_WYG_025-5a03}
+  - {type: 'kr:newline', offset: 982, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl75}
+  - {type: line-break, offset: 982, content: '', id: KR2m0031_WYG_025-5a04}
+  - {type: 'kr:newline', offset: 1003, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl76}
+  - {type: line-break, offset: 1003, content: '', id: KR2m0031_WYG_025-5a05}
+  - {type: 'kr:newline', offset: 1024, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl77}
+  - {type: line-break, offset: 1024, content: '', id: KR2m0031_WYG_025-5a06}
+  - {type: 'kr:newline', offset: 1041, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl78}
+  - {type: line-break, offset: 1041, content: '', id: KR2m0031_WYG_025-5a07}
+  - {type: 'kr:newline', offset: 1062, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl79}
+  - {type: line-break, offset: 1062, content: '', id: KR2m0031_WYG_025-5a08}
+  - {type: 'kr:newline', offset: 1077, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl80}
+  - {type: page-break, offset: 1077, content: '', id: KR2m0031_WYG_025-5b, image: WYG0651/WYG0651-0601b.png}
+  - {type: 'kr:newline', offset: 1077, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl81}
+  - {type: line-break, offset: 1077, content: '', id: KR2m0031_WYG_025-5b01}
+  - {type: 'kr:newline', offset: 1098, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl82}
+  - {type: line-break, offset: 1098, content: '', id: KR2m0031_WYG_025-5b02}
+  - {type: 'kr:newline', offset: 1113, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl83}
+  - {type: line-break, offset: 1113, content: '', id: KR2m0031_WYG_025-5b03}
+  - {type: 'kr:newline', offset: 1134, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl84}
+  - {type: line-break, offset: 1134, content: '', id: KR2m0031_WYG_025-5b04}
+  - {type: 'kr:newline', offset: 1136, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl85}
+  - {type: line-break, offset: 1136, content: '', id: KR2m0031_WYG_025-5b05}
+  - {type: 'kr:newline', offset: 1157, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl86}
+  - {type: line-break, offset: 1157, content: '', id: KR2m0031_WYG_025-5b06}
+  - {type: 'kr:newline', offset: 1160, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl87}
+  - {type: line-break, offset: 1160, content: '', id: KR2m0031_WYG_025-5b07}
+  - {type: 'kr:newline', offset: 1181, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl88}
+  - {type: line-break, offset: 1181, content: '', id: KR2m0031_WYG_025-5b08}
+  - {type: 'kr:newline', offset: 1201, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl89}
+  - {type: page-break, offset: 1201, content: '', id: KR2m0031_WYG_025-6a, image: WYG0651/WYG0651-0601c.png}
+  - {type: 'kr:newline', offset: 1201, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl90}
+  - {type: line-break, offset: 1201, content: '', id: KR2m0031_WYG_025-6a01}
+  - {type: 'kr:newline', offset: 1222, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl91}
+  - {type: line-break, offset: 1222, content: '', id: KR2m0031_WYG_025-6a02}
+  - {type: 'kr:newline', offset: 1223, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl92}
+  - {type: line-break, offset: 1223, content: '', id: KR2m0031_WYG_025-6a03}
+  - {type: 'kr:newline', offset: 1244, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl93}
+  - {type: line-break, offset: 1244, content: '', id: KR2m0031_WYG_025-6a04}
+  - {type: 'kr:newline', offset: 1257, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl94}
+  - {type: line-break, offset: 1257, content: '', id: KR2m0031_WYG_025-6a05}
+  - {type: 'kr:newline', offset: 1278, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl95}
+  - {type: line-break, offset: 1278, content: '', id: KR2m0031_WYG_025-6a06}
+  - {type: 'kr:newline', offset: 1286, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl96}
+  - {type: line-break, offset: 1286, content: '', id: KR2m0031_WYG_025-6a07}
+  - {type: 'kr:newline', offset: 1307, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl97}
+  - {type: line-break, offset: 1307, content: '', id: KR2m0031_WYG_025-6a08}
+  - {type: 'kr:newline', offset: 1326, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl98}
+  - {type: page-break, offset: 1326, content: '', id: KR2m0031_WYG_025-6b, image: WYG0651/WYG0651-0601d.png}
+  - {type: 'kr:newline', offset: 1326, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl99}
+  - {type: line-break, offset: 1326, content: '', id: KR2m0031_WYG_025-6b01}
+  - {type: 'kr:newline', offset: 1347, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl100}
+  - {type: line-break, offset: 1347, content: '', id: KR2m0031_WYG_025-6b02}
+  - {type: 'kr:newline', offset: 1367, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl101}
+  - {type: line-break, offset: 1367, content: '', id: KR2m0031_WYG_025-6b03}
+  - {type: 'kr:newline', offset: 1388, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl102}
+  - {type: line-break, offset: 1388, content: '', id: KR2m0031_WYG_025-6b04}
+  - {type: 'kr:newline', offset: 1390, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl103}
+  - {type: line-break, offset: 1390, content: '', id: KR2m0031_WYG_025-6b05}
+  - {type: 'kr:newline', offset: 1411, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl104}
+  - {type: line-break, offset: 1411, content: '', id: KR2m0031_WYG_025-6b06}
+  - {type: 'kr:newline', offset: 1422, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl105}
+  - {type: line-break, offset: 1422, content: '', id: KR2m0031_WYG_025-6b07}
+  - {type: 'kr:newline', offset: 1443, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl106}
+  - {type: line-break, offset: 1443, content: '', id: KR2m0031_WYG_025-6b08}
+  - {type: 'kr:newline', offset: 1458, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl107}
+  - {type: page-break, offset: 1458, content: '', id: KR2m0031_WYG_025-7a, image: WYG0651/WYG0651-0602a.png}
+  - {type: 'kr:newline', offset: 1458, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl108}
+  - {type: line-break, offset: 1458, content: '', id: KR2m0031_WYG_025-7a01}
+  - {type: 'kr:newline', offset: 1479, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl109}
+  - {type: line-break, offset: 1479, content: '', id: KR2m0031_WYG_025-7a02}
+  - {type: 'kr:newline', offset: 1492, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl110}
+  - {type: line-break, offset: 1492, content: '', id: KR2m0031_WYG_025-7a03}
+  - {type: 'kr:newline', offset: 1513, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl111}
+  - {type: line-break, offset: 1513, content: '', id: KR2m0031_WYG_025-7a04}
+  - {type: 'kr:newline', offset: 1526, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl112}
+  - {type: line-break, offset: 1526, content: '', id: KR2m0031_WYG_025-7a05}
+  - {type: 'kr:newline', offset: 1547, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl113}
+  - {type: line-break, offset: 1547, content: '', id: KR2m0031_WYG_025-7a06}
+  - {type: 'kr:newline', offset: 1551, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl114}
+  - {type: line-break, offset: 1551, content: '', id: KR2m0031_WYG_025-7a07}
+  - {type: 'kr:newline', offset: 1572, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl115}
+  - {type: line-break, offset: 1572, content: '', id: KR2m0031_WYG_025-7a08}
+  - {type: 'kr:newline', offset: 1593, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl116}
+  - {type: page-break, offset: 1593, content: '', id: KR2m0031_WYG_025-7b, image: WYG0651/WYG0651-0602b.png}
+  - {type: 'kr:newline', offset: 1593, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl117}
+  - {type: line-break, offset: 1593, content: '', id: KR2m0031_WYG_025-7b01}
+  - {type: 'kr:newline', offset: 1602, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl118}
+  - {type: line-break, offset: 1602, content: '', id: KR2m0031_WYG_025-7b02}
+  - {type: 'kr:newline', offset: 1623, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl119}
+  - {type: line-break, offset: 1623, content: '', id: KR2m0031_WYG_025-7b03}
+  - {type: 'kr:newline', offset: 1626, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl120}
+  - {type: line-break, offset: 1626, content: '', id: KR2m0031_WYG_025-7b04}
+  - {type: 'kr:newline', offset: 1647, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl121}
+  - {type: line-break, offset: 1647, content: '', id: KR2m0031_WYG_025-7b05}
+  - {type: 'kr:newline', offset: 1649, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl122}
+  - {type: line-break, offset: 1649, content: '', id: KR2m0031_WYG_025-7b06}
+  - {type: 'kr:newline', offset: 1670, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl123}
+  - {type: line-break, offset: 1670, content: '', id: KR2m0031_WYG_025-7b07}
+  - {type: 'kr:newline', offset: 1674, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl124}
+  - {type: line-break, offset: 1674, content: '', id: KR2m0031_WYG_025-7b08}
+  - {type: indent, offset: 1674, content: 　　, id: KR2m0031_krp_025-bkkind9}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl125}
+  - {type: page-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a, image: WYG0651/WYG0651-0602c.png}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl126}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a01}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind10}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl127}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a02}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind11}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl128}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a03}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind12}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl129}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a04}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind13}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl130}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a05}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind14}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl131}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a06}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind15}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl132}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a07}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind16}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl133}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8a08}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind17}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl134}
+  - {type: page-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b, image: WYG0651/WYG0651-0602d.png}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl135}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b01}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind18}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl136}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b02}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind19}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl137}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b03}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind20}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl138}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b04}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind21}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl139}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b05}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind22}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl140}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b06}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind23}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl141}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b07}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind24}
+  - {type: 'kr:newline', offset: 1693, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl142}
+  - {type: line-break, offset: 1693, content: '', id: KR2m0031_WYG_025-8b08}
+  - {type: indent, offset: 1693, content: 　, id: KR2m0031_krp_025-bkkind25}
+  - {type: 'kr:newline', offset: 1702, content: '
+
+      ', id: KR2m0031_krp_025-bkkkrnewl143}
+  back: []
+hash: sha256:905ba062e24b9a82992a0f663b4c05c42224ecd22be0afba8091773390c308a7

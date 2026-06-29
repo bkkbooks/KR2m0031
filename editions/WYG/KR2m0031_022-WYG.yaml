@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/WYG/v1/juan/22
+seq: 22
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_022-1a, image: WYG0651/WYG0651-0591a.png}
+body:
+  text: 明謚紀彚編卷二十二明郭良翰撰臣謚外夷天下大一統也故外夷得附之臣恭獻日本國王源道義永樂恭愍髙麗國王王顓洪武恭順浡泥國王麻那惹加那乃永樂朝鮮國王李珦景泰恭定蘇禄國東王巴都葛叭荅剌永樂朝鮮國王李芳逺永樂恭靖朝鮮國權署國事李曔永樂恭僖朝鮮國王李懌嘉靖恭憲朝鮮國王李峘隆慶康獻朝鮮國王李旦永樂康靖古麻剌國王幹剌義亦敦永樂朝鮮國王李娎𢎞治莊憲朝鮮國王李祹景泰惠莊朝鮮國王李瑈成化襄悼朝鮮國王李晄成化懷簡朝鮮國王世子贈王李暲成化榮靖朝鮮國王李峼嘉靖明謚紀彚編卷二十二
+  hash: sha256:19c9076b1b331f5a4ebd34d01d153e740d18b3aa08109612f137c68445b65b70
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷二十二
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_022.txt
+hash: sha256:2cf5f8781e03b12a546f8ddd80def0a71f970eb6ed9706874d938a63ee64f88a

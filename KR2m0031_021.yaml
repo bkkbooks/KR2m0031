@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/krp/v1/juan/21
+seq: 21
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_021-1a, image: WYG0651/WYG0651-0590a.png}
+body:
+  text: 明謚紀彚編卷二十一明郭良翰撰臣謚追贈前朝諸臣文節謝枋得宋招諭使知信州景泰道徳博聞謹身制度河南信州人忠烈紀信漢將軍追封滎澤侯正徳危身奉上剛正曰烈文天祥宋少保封信國公景泰臨難不忘國秉徳遵業江西廬陵人忠毅張拯唐贊善大夫正徳臨患不忘國强而能斷忠襄鄧文進唐韶州刺史贈鷹揚將軍景泰臨患不忘國因事有功廣西始興人忠壯蘇緘宋知邕州事按宋時原謚忠勇景泰臨患不忘國武而不遂忠愍譚必宋邕州推官贈金紫光禄大夫景泰臨患不忘國在國逢難江西樂昌人按閣籍云擬人必于其倫如文宣之為孔子謚不當復用如懿文懿安宣文在今亦不當復用如文成文正文忠武安武穆武寧靖節康節和靖茍非其人與前人匹者不宜輕用如文昭武成之為閣名如共和熙寧宣和靖康等號昭灼人耳目者亦宜勿用明謚紀彚編卷二十一
+  hash: sha256:6b89520b6d610900dcf780950edb11e2cb9784181e7c467f8e8e3989053a949d
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷二十一
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_021.txt
+hash: sha256:e32c07103f7ed7a66263b2e63b28f541a1eb6df5d2a9c159f911fd356270e8b0

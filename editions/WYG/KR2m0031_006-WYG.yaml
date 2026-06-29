@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/WYG/v1/juan/6
+seq: 6
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_006-1a, image: WYG0651/WYG0651-0493a.png}
+body:
+  text: 明諡紀彚編卷六明郭良翰撰尊諡三皇妃諡四字恭和榮順文廟賢妃王氏永樂恭順榮穆文廟麗妃陳氏永樂恭荘端惠英廟徳妃魏氏成化恭和安靖英廟順妃樊氏成化恭恪荘僖憲廟淑妃紀氏成化恭淑安僖世廟追封榮妃楊氏端静恭惠世廟淑妃楊氏永樂端静安和英廟惠妃王氏成化荘静安榮髙廟惠妃崔氏永樂英廟淑妃髙氏正徳荘僖端肅英廟安妃楊氏成化昭肅靖惠文廟賢妃王氏永樂昭惠恭懿文廟順妃王氏永樂昭肅靖端英廟賢妃王氏成化忠敬昭順文廟賢妃喻氏永樂惠穆昭敬文廟順妃錢氏永樂康靖荘和文廟惠妃崔氏永樂康惠荘肅文廟麗妃韓氏永樂康穆懿恭文廟惠妃吳氏永樂貞順懿恭英廟敬妃劉氏天順靖荘安穆英廟宸妃萬氏成化安和榮靖英廟麗妃劉氏正徳端惠安榮世廟靖妃盧氏嘉靖明諡紀彚編卷六
+  hash: sha256:f2263f03968acfa5ae6250ce4b32dc8899bf2cc6f0dbc416349d484b81a07fb2
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷六
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_006.txt
+hash: sha256:eecab181f7f192dd93f924aa275f316821e6f0349181ebf2e14e604a98bb87a4

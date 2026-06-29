@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/WYG/v1/juan/9
+seq: 9
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_009-1a, image: WYG0651/WYG0651-0500c.png}
+body:
+  text: 明諡紀彚編卷九明郭良翰撰尊諡六公主悼簡徳安公主永樂末年貞懿永嘉大長公主嘉靖按公主故無賜諡惟仁廟以第四女蚤夭而最鍾愛特諡悼簡世宗朝太師翊國公郭勛承恩請追諡髙祖母永嘉大長公主特諡貞懿明諡紀彚編卷九
+  hash: sha256:09322120ae3b96fbd5b433bb6719f2238c25d1d32a8b93935349c8ab9b03a801
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷九
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_009.txt
+hash: sha256:5fa891e318cc116d6f509ec0c0081351ded9ad52b2fa45b177a766eab6465eec

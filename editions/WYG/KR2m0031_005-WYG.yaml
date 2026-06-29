@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/WYG/v1/juan/5
+seq: 5
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_005-1a, image: WYG0651/WYG0651-0492a.png}
+body:
+  text: 明諡紀彚編卷五明郭良翰撰尊諡二皇妃諡六字恭肅端順榮靖憲廟皇貴妃萬氏嘉靖端和恭順温僖世廟皇貴妃王氏嘉靖榮安惠順端僖世廟皇貴妃閻氏嘉靖荘順安榮貞静世廟皇貴妃沈氏萬厯恭順榮荘端静追封皇貴妃李氏萬厯温肅端静純懿皇貴妃王氏萬厯四十年東宫生母明諡紀彚編卷五
+  hash: sha256:7715ab1b9bdbe380f36bf366216afaa76b93d4c86ea5376f9d78cf6b89080302
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷五
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_005.txt
+hash: sha256:6b37ca50ed12c7239dea76abd6fed344e97cd9060b2f4af480cb40163e38d130

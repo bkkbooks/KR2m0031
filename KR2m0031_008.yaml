@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0031/krp/v1/juan/8
+seq: 8
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_008-1a, image: WYG0651/WYG0651-0499c.png}
+body:
+  text: 明諡紀彚編卷八明郭良翰撰尊諡五東宫懿文皇太子標洪武懷獻皇太子見濟景泰悼恭皇太子祐極成化哀冲皇太子載基嘉靖荘敬皇太子載壑嘉靖憲懷皇太子翊釴隆慶東宫妃恭静端懿温惠萬厯皇太子妃郭氏明諡紀彚編卷八
+  hash: sha256:41232b86d1f671fe75176ea38bc696b14bd7b5abc1534afef0fe78110a0f5e09
+metadata:
+  title: 明諡紀彙編
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:51:45.700137'
+  juan_title: 卷八
+  source:
+    repository: kanripo
+    path: KR2m0031/KR2m0031_008.txt
+hash: sha256:612e7ee70838cbf802e4ec4ca7446072386f03cd02b46882ee2f00a457f95e25
