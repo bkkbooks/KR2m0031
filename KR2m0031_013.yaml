@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_013-1a, image: WYG0651/WYG0651-0552a.png}
 body:
-  text: 明謚紀彚編卷十三明郭良翰撰尊謚十王妃愍烈秦愍王妃王氏洪武恭惠趙王髙燧妃沐氏永樂貞烈周府羅山王有熼妃張氏宣徳衞恭王妃楊氏正統寧府信豐悼惠王妃劉氏周憲王妃鞏氏韓靖王妃劉氏景泰貞惠越靖王妃吳氏正統貞肅周府河隂王妃鞏氏正統貞順鄭府新平王妃巫氏景泰趙惠王繼妃邵氏蜀府永川莊簡王妃何氏天順肅貞唐悼簡世子妃胡氏正統靜節蜀獻王繼妃徐氏天順明謚紀彚編卷十三
-  hash: sha256:4d5d4db6165c6d4ea9b40ca1246d80ae58f07e5518134e5a824c481ec9c2ca54
+  text: 明諡紀彚編卷十三明郭良翰撰尊諡十王妃愍烈秦愍王妃王氏洪武恭惠趙王髙燧妃沐氏永樂貞烈周府羅山王有熼妃張氏宣德衛恭王妃楊氏正統寧府信豐悼惠王妃劉氏周憲王妃鞏氏韓靖王妃劉氏景泰貞惠越靖王妃吳氏正統貞肅周府河隂王妃鞏氏正統貞順鄭府新平王妃巫氏景泰趙惠王繼妃邵氏蜀府永川莊簡王妃何氏天順肅貞唐悼簡世子妃胡氏正統靜節蜀獻王繼妃徐氏天順明諡紀彚編卷十三
+  hash: sha256:b9b151ac0ab484558afe42c1439fa190ee036571b51dd5092009efac39684df8
 metadata:
   title: 明諡紀彙編
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2m0031/KR2m0031_013.txt
-hash: sha256:68ec9fc7dc494bd32ea87115925343ec559ab0511009a6be09037375daba95dc
+hash: sha256:a5f41a5ab5a7f3a56f2dbade3dc551cc3b53f44ec832cd70df8ba659c9da3c3e

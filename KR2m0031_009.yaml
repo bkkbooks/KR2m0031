@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_009-1a, image: WYG0651/WYG0651-0500c.png}
 body:
-  text: 明諡紀彚編卷九明郭良翰撰尊諡六公主悼簡徳安公主永樂末年貞懿永嘉大長公主嘉靖按公主故無賜諡惟仁廟以第四女蚤夭而最鍾愛特諡悼簡世宗朝太師翊國公郭勛承恩請追諡髙祖母永嘉大長公主特諡貞懿明諡紀彚編卷九
-  hash: sha256:09322120ae3b96fbd5b433bb6719f2238c25d1d32a8b93935349c8ab9b03a801
+  text: 明諡紀彚編卷九明郭良翰撰尊諡六公主悼簡德安公主永樂末年貞懿永嘉大長公主嘉靖按公主故無賜諡惟仁廟以第四女蚤夭而最鍾愛特諡悼簡世宗朝太師翊國公郭勛承恩請追諡髙祖母永嘉大長公主特諡貞懿明諡紀彚編卷九
+  hash: sha256:abaa5317c0f55ec9f9e9f8305db3f90730c5a287cc3e5a0b67ff0e45b45834c5
 metadata:
   title: 明諡紀彙編
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2m0031/KR2m0031_009.txt
-hash: sha256:7cc0527a06e18489836588b4bd75579cdf1fb6965f1b7dc509bde4b5a199a4c5
+hash: sha256:27dae3ecfd45f5373b08fb3e4c83c5851d47888037404fafab7e86ceaefdca49

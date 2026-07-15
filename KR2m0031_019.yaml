@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2m0031_WYG_019-1a, image: WYG0651/WYG0651-0588a.png}
 body:
-  text: 明謚紀彚編卷十九明郭良翰撰臣謚異流文康榮靖邵元節致一真人贈少師嘉靖隆慶初追奪江西貴溪人榮康惠肅陶仲文秉一真人恭誠伯嘉靖隆慶初追奪湖廣黄岡人按元節初死内閣擬二謚以請御批俱用之見顧文康夏文愍諸公碑誌可據後仲文死遂用邵例耳明謚紀彚編卷十九
-  hash: sha256:565304071f9ffdbb88c7222b4faaac5288559faa8fcc3f91ee93c1dfdb8e4e98
+  text: 明諡紀彚編卷十九明郭良翰撰臣諡異流文康榮靖邵元節致一真人贈少師嘉靖隆慶初追奪江西貴溪人榮康惠肅陶仲文秉一真人恭誠伯嘉靖隆慶初追奪湖廣黃岡人按元節初死內閣擬二諡以請御批俱用之見顧文康夏文愍諸公碑志可據後仲文死遂用邵例耳明諡紀彚編卷十九
+  hash: sha256:1e881728fdf133f4b9c3ce574249fb1fb70687baa2eb7843769637f13315ae17
 metadata:
   title: 明諡紀彙編
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2m0031/KR2m0031_019.txt
-hash: sha256:c1e1aabf07620a0fd9ba609c68b71c52e33349ba135c1c52a09b89751e7f3084
+hash: sha256:54a89fd76f761a6ff5cf3c04b11a23c04f3c9e1bd987f0dc61ff51d6a683021e
